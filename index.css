@@ -1,0 +1,398 @@
+*{
+    padding: 0px;
+    margin: 0px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+body{
+    background-color: rgb(240, 240, 240);
+    color: rgb(0,0,0);
+    line-height: 1.5;
+}
+header{
+    background-color: rgb(240, 240, 240);
+    box-shadow: 0px 0px 2px 0px rgba(0, 0, 0, 0.4);
+    padding: 1.4rem;
+}
+main{
+    width: 75%;
+    justify-self: center;
+}
+section{
+    margin: 4rem 0;
+}
+nav{
+    font-weight: 600;
+}
+ul{
+    display: flex;
+    justify-content: center;
+    list-style: none;
+    gap: 2rem;
+}
+a{
+    text-decoration: none;
+    width: min-content;
+}
+a:link,a:visited{
+    color: rgb(0, 0, 0); 
+}
+
+
+/* =================================
+   SEÇÃO SOBRE MIM
+================================= */
+
+#sobremim h1 {
+    margin-bottom: 2rem;
+    font-size: 2rem;
+}
+
+.sobre-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 3rem;
+}
+
+/* Foto de perfil */
+
+#img_portfolio {
+    border: 1px solid rgb(220, 220, 220);
+    width: 15rem;
+    height: 15rem;
+    flex-shrink: 0;
+    border-radius: 50%;
+    overflow: hidden;
+}
+
+#img_dev {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 50%;
+}
+
+/* Descrição e redes sociais */
+
+.sobre-conteudo {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 1.5rem;
+    max-width: 40rem;
+}
+
+#text-aboutme {
+    font-size: 1rem;
+    line-height: 1.8;
+    color: #444;
+    text-align: justify;
+}
+
+/* Ícones de redes sociais */
+
+.name_contacts {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+.name_contacts a {
+    width: 2.8rem;
+    height: 2.8rem;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background-color: #fff;
+    border: 1px solid #e5e5e5;
+    border-radius: 50%;
+
+}
+
+.social_media_icon {
+    width: 1.5rem;
+    height: 1.5rem;
+    object-fit: contain;
+}
+
+
+/* Seção de Formação Acadêmica */
+#formacao h2{
+    margin-bottom: 1rem;
+}
+.formacao-card{
+    background-color: #fff;
+    border-radius: 0.75rem;
+    padding: 2rem;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+}
+.formacao-cabecalho{
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 1rem;
+    margin-bottom: 1.5rem;
+}
+.formacao-cabecalho h3{
+    font-size: 1.25rem;
+    margin-bottom: 0.25rem;
+}
+.instituicao{
+    color: #555;
+}
+.status-formacao{
+    background-color: #e8f3eb;
+    color: #246238;
+    border-radius: 999px;
+    padding: 0.35rem 0.8rem;
+    font-size: 0.85rem;
+    white-space: nowrap;
+}
+.formacao-detalhes{
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1.25rem;
+}
+.formacao-item{
+    border-top: 1px solid #e5e5e5;
+    padding-top: 0.8rem;
+}
+.formacao-label{
+    color: #666;
+    font-size: 0.85rem;
+    font-weight: 600;
+}
+.formacao-item p{
+    margin-top: 0.2rem;
+}
+
+@media (max-width: 700px){
+    main{ width: 90%; }
+    ul{ flex-wrap: wrap; gap: 1rem; }
+    .formacao-cabecalho{ flex-direction: column; }
+    .formacao-detalhes{ grid-template-columns: 1fr; }
+    .formacao-card{ padding: 1.25rem; }
+}
+
+/* Seção de Tecnologia */
+#lista-tecnologias{
+    display: flex;
+    align-items: start;
+    gap: 1rem;
+}
+.tecnologia{
+    background-color: rgb(5,5,5);
+    color: rgb(255,255,255);
+    padding: 0.2rem;
+    border-radius: 10%;
+    padding: 0.5rem;
+}
+.img_technology{
+    width: 2rem;
+}
+
+/* Seção de Projetos */
+
+#lista-projetos {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1.25rem;
+}
+
+.project-link {
+    display: block;
+    width: auto;
+    color: inherit;
+    border-radius: 1rem;
+}
+
+.project-card {
+    box-sizing: border-box;
+    height: 100%;
+    min-height: 13rem;
+    padding: 1.5rem;
+
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+
+    background: linear-gradient(145deg, #ffffff, #f8f8f8);
+    border: 1px solid #e5e5e5;
+    border-radius: 1rem;
+
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.045);
+
+    transition: transform 0.2s ease,
+                box-shadow 0.2s ease,
+                border-color 0.2s ease;
+}
+
+.project-card:hover {
+    transform: translateY(-5px);
+    border-color: #bdbdbd;
+    box-shadow: 0 12px 26px rgba(0, 0, 0, 0.09);
+}
+
+.project-link:focus-visible {
+    outline: 3px solid #555;
+    outline-offset: 4px;
+}
+
+.project-card-top {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 1.1rem;
+}
+
+.project-number {
+    color: #777;
+    font-size: 0.8rem;
+    font-weight: bold;
+    letter-spacing: 0.08em;
+}
+
+.project-arrow {
+    width: 2rem;
+    height: 2rem;
+
+    display: grid;
+    place-items: center;
+
+    border-radius: 50%;
+    background-color: #eeeeee;
+    color: #222;
+    font-size: 1.1rem;
+}
+
+.project-card h3 {
+    font-size: 1.2rem;
+    margin-bottom: 0.45rem;
+}
+
+.project-card p {
+    color: #606060;
+    font-size: 0.95rem;
+    line-height: 1.55;
+    margin-bottom: 1.25rem;
+}
+
+.project-platform {
+    display: inline-block;
+    margin-bottom: 0.6rem;
+    padding: 0.15rem 0.5rem;
+
+    border-radius: 999px;
+    background: #ededed;
+    color: #555;
+
+    font-size: 0.68rem;
+    font-weight: 600;
+    text-transform: uppercase;
+}
+
+.project-cta {
+    margin-top: auto;
+    color: #222;
+    font-size: 0.88rem;
+    font-weight: bold;
+}
+
+
+/* Seção idiomas */
+
+#lista-idiomas {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1.25rem;
+}
+
+.idioma-card {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+
+    padding: 1.4rem;
+
+    background-color: #fff;
+    border: 1px solid #e5e5e5;
+    border-radius: 1rem;
+
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.045);
+
+}
+
+.idioma-icone {
+    flex: 0 0 3.25rem;
+    width: 3.25rem;
+    height: 3.25rem;
+
+    display: grid;
+    place-items: center;
+
+    border-radius: 0.9rem;
+    background: #ededed;
+    color: #333;
+
+    font-size: 0.95rem;
+    font-weight: 800;
+    letter-spacing: 0.04em;
+}
+
+.idioma-conteudo h3 {
+    font-size: 1.05rem;
+    margin-bottom: 0.2rem;
+}
+
+.idioma-nivel {
+    color: #666;
+    font-size: 0.85rem;
+    margin-bottom: 0.35rem;
+}
+
+.idioma-placeholder {
+    display: inline-block;
+
+    color: #444;
+    background: #f1f1f1;
+    border: 1px solid #e5e5e5;
+
+    border-radius: 999px;
+    padding: 0.25rem 0.65rem;
+
+    font-size: 0.8rem;
+}
+
+@media (max-width: 900px) {
+    main {
+        width: 88%;
+    }
+}
+
+@media (max-width: 700px) {
+
+    #lista-projetos,
+    #lista-idiomas {
+        grid-template-columns: 1fr;
+    }
+
+    .project-card {
+        min-height: 11rem;
+    }
+}
+
+
+/* Footer */
+
+footer{
+    background-color: rgb(2,2,2);
+    color: rgb(200, 200, 200);
+    padding: 3rem;
+}
+
+#copyright{
+    text-align: center;
+}

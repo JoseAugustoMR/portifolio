@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Detalhes do projeto Center Pet (Mobile).">
+    <title>Center Pet (Mobile) | Portfólio Pessoal</title>
+    <link rel="stylesheet" href="projetos.css">
+</head>
+<body>
+    <header>
+        <nav aria-label="Navegação principal">
+            <a href="../index.html">Início / Portfólio</a>
+            <a href="#descricao">Sobre o projeto</a>
+            <a href="#tecnologias">Tecnologias</a>
+            <a href="#screenshots">Screenshots</a>
+            <a href="#participacao">Minha participação</a>
+        </nav>
+    </header>
+
+    <main>
+        <!-- APRESENTAÇÃO: altere o nome e o resumo do projeto -->
+        <section class="hero">
+            <h1>Center Pet (Mobile)</h1>
+        </section>
+
+        <section id="descricao">
+            <h2>Descrição do projeto</h2>
+            <div class="content-card">
+                <p class="placeholder">Está é uma versão mobile da plataforma web Center Pet, utilizando React Native e Expo para desenvolver a versão mobile e consequentemente dando mais acessibilidade para a causa, porém utilizando a mesma API do projeto web do Center Pet.</p>
+            </div>
+        </section>
+
+        <section id="tecnologias">
+            <h2>Tecnologias utilizadas no projeto</h2>
+            <div class="content-card">
+                <div class="project-meta">
+                    <span class="tag">React Native</span>
+                    <span class="tag">Expo</span>
+                    <span class="tag">NativeWind</span>
+                    <span class="tag">ApiREST</span>
+                </div>
+            </div>
+        </section>
+
+        <section id="screenshots">
+            <h2>Projeto em funcionamento</h2>
+            <div class="gallery">
+                <!-- Duplique este bloco para adicionar mais imagens. Coloque os arquivos na pasta assets/projetos/. -->
+                <figure class="screenshot">
+                    <img src="../assets/projetos/tela_detalhes_centerpet_mobile_01.png" alt="Screenshot 1 do projeto" onerror="this.style.display='none'">
+                    <figcaption>Tela Home do Center Pet Mobile</figcaption>
+                </figure>
+                <figure class="screenshot">
+                    <img src="../assets/projetos/tela_detalhes_centerpet_mobile_02.png" alt="Screenshot 2 do projeto" onerror="this.style.display='none'">
+                    <figcaption>Tela de Catálogo de Pets para Adoção</figcaption>
+                </figure>
+                <figure class="screenshot">
+                    <img src="../assets/projetos/tela_detalhes_centerpet_mobile_03.png" alt="Screenshot 3 do projeto" onerror="this.style.display='none'">
+                    <figcaption>Tela de Ficha Técnica do Pet</figcaption>
+                </figure>
+            </div>
+        </section>
+
+        <section id="participacao">
+            <h2>Minha participação no projeto</h2>
+            <div class="content-card">
+                <p class="placeholder">Participei no desenvolvimento de protótipos de tela para transformar as telas web do Center Pet para uma versão mobile para depois poder construí-las usando React Native e Expo.</p>
+                <h3 style="margin-top: 1.2rem; margin-bottom: .5rem;">Tecnologias que utilizei</h3>
+                <div class="project-meta">
+                    <span class="tag">React Native</span>
+                    <span class="tag">Expo</span>
+                </div>
+            </div>
+        </section>
+
+        <section>
+            <h2>Acessar o código-fonte</h2>
+            <div class="content-card">
+                <p>Consulte o repositório para visualizar os arquivos e o desenvolvimento do projeto.</p>
+                <!-- Troque # pelo endereço do repositório GitHub. -->
+                <div class="actions">
+                    <a class="button" href="https://github.com/Center-Pet/center-pet-mobile" target="_blank" rel="noopener noreferrer">Acessar código no GitHub</a>
+                    <a class="button secondary" href="../index.html">Voltar ao portfólio</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>José Augusto Mamani Rosales</p>
+        <p>Portfólio Pessoal · <span id="year-copy"></span></p>
+    </footer>
+    <script>
+        document.getElementById('year-copy').textContent = new Date().getFullYear();
+    </script>
+</body>
+</html>

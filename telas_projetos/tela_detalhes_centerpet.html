@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Detalhes do projeto Center Pet.">
+    <title>Center Pet | Portfólio Pessoal</title>
+    <link rel="stylesheet" href="projetos.css">
+</head>
+<body>
+    <header>
+        <nav aria-label="Navegação principal">
+            <a href="../index.html">Início / Portfólio</a>
+            <a href="#descricao">Sobre o projeto</a>
+            <a href="#tecnologias">Tecnologias</a>
+            <a href="#screenshots">Screenshots</a>
+            <a href="#participacao">Minha participação</a>
+        </nav>
+    </header>
+
+    <main>
+        <!-- APRESENTAÇÃO: altere o nome e o resumo do projeto -->
+        <section class="hero">
+            <h1>Center Pet</h1>
+        </section>
+
+        <section id="descricao">
+            <h2>Descrição do projeto</h2>
+            <div class="content-card">
+                <p class="placeholder">O Center Pet é uma aplicação que visa auxiliar ONGs ou projetos de adoção de Pet para que mais animais possam ser adotados por pessoas interessadas em ter um. Um usuário pode se cadastrar na plataforma informando se é uma ONG ou um adotante. Os adotantes, no momento da adoção, precisam responder a um formulário que confirmará que o adotante tem condições de cuidar de um pet. As ONGs ou projetos tem acesso a uma lista de pedidos de adoções realizadas por pessoas interessadas em adotar e um dashboard com gráficos que mostram o número de pets adotados, qual mês teve mais adoções realizadas com sucesso, qual a espécie mais adotada, e muitas outras funções. O projeto foi desenvolvido separando em um projeto web e uma API. Para web, as telas foram contruídas usando principalmente React para criação das telas e componentes para reaproveitamento, combinando com React Router para criar a navegação para o usuário poder acessar outras páginas. Para API, utilizamos Node.js de modo que comunica-se com o banco MongoDB para recuperação e inserção de dados.</p>
+            </div>
+        </section>
+
+        <section id="tecnologias">
+            <h2>Tecnologias utilizadas no projeto</h2>
+            <div class="content-card">
+                <div class="project-meta">
+                    <span class="tag">React</span>
+                    <span class="tag">Tailwind CSS</span>
+                    <span class="tag">Material UI</span>
+                    <span class="tag">Node.js</span>
+                    <span class="tag">MongoDB</span>
+                    <span class="tag">JWT</span>
+                </div>
+            </div>
+        </section>
+
+        <section id="screenshots">
+            <h2>Projeto em funcionamento</h2>
+            <div class="gallery">
+                <!-- Duplique este bloco para adicionar mais imagens. Coloque os arquivos na pasta assets/projetos/. -->
+                <figure class="screenshot">
+                    <img src="../assets/projetos/tela_detalhes_centerpet_01.png" alt="Screenshot 1 do projeto" onerror="this.style.display='none'">
+                    <figcaption>Tela Home do Center Pet</figcaption>
+                </figure>
+                <figure class="screenshot">
+                    <img src="../assets/projetos/tela_detalhes_centerpet_02.png" alt="Screenshot 2 do projeto" onerror="this.style.display='none'">
+                    <figcaption>Tela de Catálogo de Pets para Adoção</figcaption>
+                </figure>
+                <figure class="screenshot">
+                    <img src="../assets/projetos/tela_detalhes_centerpet_03.png" alt="Screenshot 3 do projeto" onerror="this.style.display='none'">
+                    <figcaption>Tela de Ficha Técnica do Pet</figcaption>
+                </figure>
+            </div>
+        </section>
+
+        <section id="participacao">
+            <h2>Minha participação no projeto</h2>
+            <div class="content-card">
+                <p class="placeholder">Participei na prototipação da páginas usando Figma para construção de uma visão inicial das telas, no desenvolvimento das telas de home, catálogo de pets, ficha técnica dos animais, perfil do adotante/ONG e também de componentes react (lista de pedidos de adoções para ONGs, gráficos de dashboard para ONGs, cards de animais e carrosel dos cards) e por fim na tarefa de responsividade para diferentes visões de telas dos usuários (Desktop, Tablet, Mobile).</p>
+                <h3 style="margin-top: 1.2rem; margin-bottom: .5rem;">Tecnologias que utilizei</h3>
+                <div class="project-meta">
+                    <span class="tag">React</span>
+                    <span class="tag">Material UI</span>
+                    <span class="tag">Node.js</span>
+                </div>
+            </div>
+        </section>
+
+        <section>
+            <h2>Acessar o código-fonte</h2>
+            <div class="content-card">
+                <p>Consulte o repositório para visualizar os arquivos e o desenvolvimento do projeto.</p>
+                <!-- Troque # pelo endereço do repositório GitHub. -->
+                <div class="actions">
+                    <a class="button" href="https://github.com/Center-Pet/center-pet-web" target="_blank" rel="noopener noreferrer">Acessar código web no GitHub</a>
+                    <a class="button" href="https://github.com/Center-Pet/center-pet-api" target="_blank" rel="noopener noreferrer">Acessar código da api no GitHub</a>
+                    <a class="button secondary" href="../index.html">Voltar ao portfólio</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>José Augusto Mamani Rosales</p>
+        <p>Portfólio Pessoal · <span id="year-copy"></span></p>
+    </footer>
+    <script>
+        document.getElementById('year-copy').textContent = new Date().getFullYear();
+    </script>
+</body>
+</html>

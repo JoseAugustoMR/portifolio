@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfólio Pessoal</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <ul>
+                <li><a href="#sobremim">Sobre mim</a></li>
+                <li><a href="#tecnologias">Tecnologias</a1></li>
+                <li><a href="#projetos">Projetos</a></li>   
+            </ul>
+        </nav>
+    </header>
+    <main>
+        
+        <section id="sobremim">
+            <h1>José Augusto Mamani Rosales</h1>
+
+            <div class="sobre-container">
+
+                <figure id="img_portfolio">
+                    <img
+                        alt="Imagem do Desenvolvedor"
+                        id="img_dev"
+                        src="./assets/img_profile.jpg"
+                    >
+                </figure>
+
+                <div class="sobre-conteudo">
+
+                    <p id="text-aboutme">
+                        Estudando na FATEC Zona Leste no curso de
+                        Desenvolvimento de Software Multiplataforma.
+                        Desenvolvi diversos projetos, como uma plataforma
+                        de troca de livros, uma plataforma para troca de
+                        conhecimentos entre usuários e também uma aplicação
+                        web para auxiliar na adoção de pets, que eventualmente
+                        ganhou uma versão mobile.
+                    </p>
+
+                    <div class="name_contacts">
+
+                        <a
+                            href="https://www.linkedin.com/in/joseaugustomamanirosales"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            aria-label="LinkedIn"
+                        >
+                            <img
+                                src="assets/linkedin.png"
+                                alt="LinkedIn"
+                                class="social_media_icon"
+                            >
+                        </a>
+
+                        <a
+                            href="https://github.com/JoseAugustoMR"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            aria-label="GitHub"
+                        >
+                            <img
+                                src="assets/github.png"
+                                alt="GitHub"
+                                class="social_media_icon"
+                            >
+                        </a>
+
+                        <a
+                            href="mailto:joseaugustomamanirosales856@gmail.com"
+                            aria-label="E-mail"
+                        >
+                            <img
+                                src="assets/e-mail.png"
+                                alt="E-mail"
+                                class="social_media_icon"
+                            >
+                        </a>
+
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+
+        <section id="formacao">
+            <h2>Formação Acadêmica</h2>
+            <div class="formacao-card">
+                <div class="formacao-cabecalho">
+                    <div>
+                        <h3>Desenvolvimento de Software Multiplataforma</h3>
+                        <p class="instituicao">FATEC Zona Leste</p>
+                    </div>
+                    <span class="status-formacao">Em andamento</span>
+                </div>
+                <div class="formacao-detalhes">
+                    <div class="formacao-item">
+                        <span class="formacao-label">Instituição de ensino</span>
+                        <p>FATEC Zona Leste</p>
+                    </div>
+                    <div class="formacao-item">
+                        <span class="formacao-label">Curso</span>
+                        <p>Desenvolvimento de Software Multiplataforma</p>
+                    </div>
+                    <div class="formacao-item">
+                        <span class="formacao-label">Início</span>
+                        <p>janeiro / 1º semestre / 2024</p>
+                    </div>
+                    <div class="formacao-item">
+                        <span class="formacao-label">Previsão de conclusão</span>
+                        <p>dezembro / 2º semestre / 2026</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="tecnologias">
+            <h2>Tecnologias</h2>
+            <div id="lista-tecnologias">
+                <span class="tecnologia">HTML</span>
+                <span class="tecnologia">CSS</span>
+                <span class="tecnologia">JavaScript</span>
+                <span class="tecnologia">Bootstrap</span>
+                <span class="tecnologia">React</span>
+                <span class="tecnologia">React Native</span>
+                <span class="tecnologia">Node.js</span>
+                <span class="tecnologia">Java</span>
+                <span class="tecnologia">Python</span>
+                <span class="tecnologia">MySQL</span>
+                <span class="tecnologia">MongoDB</span>
+            </div>
+        </section>
+        <section id="projetos">
+            <h2>Projetos</h2>
+
+            <div id="lista-projetos">
+
+                <a class="project-link" href="telas_projetos/tela_detalhes_buku.html">
+                    <article class="project-card">
+                        <div class="project-card-top">
+                            <span class="project-number">01</span>
+                            <span class="project-arrow">↗</span>
+                        </div>
+                        <h3>Buku</h3>
+                        <p>Plataforma de troca de livros entre usuários.</p>
+                        <span class="project-cta">Ver detalhes do projeto →</span>
+                    </article>
+                </a>
+
+                <a class="project-link" href="telas_projetos/tela_detalhes_centerpet.html">
+                    <article class="project-card">
+                        <div class="project-card-top">
+                            <span class="project-number">02</span>
+                            <span class="project-arrow">↗</span>
+                        </div>
+                        <h3>Center Pet</h3>
+                        <p>Aplicação web voltada ao projeto Center Pet.</p>
+                        <span class="project-cta">Ver detalhes do projeto →</span>
+                    </article>
+                </a>
+
+                <a class="project-link" href="telas_projetos/tela_detalhes_centerpet_mobile.html">
+                    <article class="project-card">
+                        <div class="project-card-top">
+                            <span class="project-number">03</span>
+                            <span class="project-arrow">↗</span>
+                        </div>
+                        <h3>Center Pet</h3>
+                        <span class="project-platform">Mobile</span>
+                        <p>Versão mobile do projeto Center Pet.</p>
+                        <span class="project-cta">Ver detalhes do projeto →</span>
+                    </article>
+                </a>
+
+                <a class="project-link" href="telas_projetos/tela_detalhes_swaply.html">
+                    <article class="project-card">
+                        <div class="project-card-top">
+                            <span class="project-number">04</span>
+                            <span class="project-arrow">↗</span>
+                        </div>
+                        <h3>Swaply</h3>
+                        <p>Plataforma de troca de conhecimentos entre usuários.</p>
+                        <span class="project-cta">Ver detalhes do projeto →</span>
+                    </article>
+                </a>
+
+            </div>
+        </section>
+
+    <section id="idiomas">
+        <h2>Idiomas</h2>
+
+        <div id="lista-idiomas">
+
+            <article class="idioma-card">
+                <div class="idioma-icone">PT</div>
+
+                <div class="idioma-conteudo">
+                    <h3>Português</h3>
+                    <p class="idioma-nivel">Nível de proficiência</p>
+                    <span class="idioma-placeholder">
+                        Nativo
+                    </span>
+                </div>
+            </article>
+
+            <article class="idioma-card">
+                <div class="idioma-icone">EN</div>
+
+                <div class="idioma-conteudo">
+                    <h3>Inglês</h3>
+                    <p class="idioma-nivel">Nível de proficiência</p>
+                    <span class="idioma-placeholder">
+                        Básico
+                    </span>
+                </div>
+            </article>
+
+        </div>
+    </section>
+
+    </main>
+    <footer>
+        <p>Whatsapp: (11) 94485-2351</p>
+        <p>Email: joseaugustomamanirosales856@gmail.com</p>
+        <p>linkedin: https://www.linkedin.com/in/joseaugustomamanirosales</p>
+        <p id="copyright">&copy; José Augusto Mamani Rosales - <span id="year-copy"></span></p>
+    </footer>
+
+    <script>
+        const year = new Date().getFullYear()
+        document.getElementById('year-copy').textContent = year
+    </script>
+</body>
+</html>

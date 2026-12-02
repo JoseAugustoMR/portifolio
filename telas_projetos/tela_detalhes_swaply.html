@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Detalhes do projeto Swaply.">
+    <title>Swaply | Portfólio Pessoal</title>
+    <link rel="stylesheet" href="projetos.css">
+</head>
+<body>
+    <header>
+        <nav aria-label="Navegação principal">
+            <a href="../index.html">Início / Portfólio</a>
+            <a href="#descricao">Sobre o projeto</a>
+            <a href="#tecnologias">Tecnologias</a>
+            <a href="#screenshots">Screenshots</a>
+            <a href="#participacao">Minha participação</a>
+        </nav>
+    </header>
+
+    <main>
+        <!-- APRESENTAÇÃO: altere o nome e o resumo do projeto -->
+        <section class="hero">
+            <h1>Swaply</h1>
+        </section>
+
+        <section id="descricao">
+            <h2>Descrição do projeto</h2>
+            <div class="content-card">
+                <p class="placeholder">Swaply é uma plataforma onde pessoas podem trocar habilidades ou conhecimentos, onde todas aprendem e ensinam ao mesmo tempo. Na plataforma, uma pessoa pode ministrar aulas e, por hora de aula ministrada, pode ganhar um crédito que pode ser usado para se inscrever em algum curso de uma pessoa instrutora. Os intrutores são os usuários que criam cursos e ministram aulas com funcionalidades de agendamento de aulas, que podem receber notas de usuários alunos para dar feedback sobre o curso. </p>
+            </div>
+        </section>
+
+        <section id="tecnologias">
+            <h2>Tecnologias utilizadas no projeto</h2>
+            <div class="content-card">
+                <div class="project-meta">
+                    <span class="tag">React</span>
+                    <span class="tag">Node.js</span>
+                    <span class="tag">JWT</span>
+                    <span class="tag">Cloudinary</span>
+                    <span class="tag">MongoDB</span>
+                    <span class="tag">Vercel</span>
+                    <span class="tag">Render</span>
+                </div>
+            </div>
+        </section>
+
+        <section id="screenshots">
+            <h2>Projeto em funcionamento</h2>
+            <div class="gallery">
+                <!-- Duplique este bloco para adicionar mais imagens. Coloque os arquivos na pasta assets/projetos/. -->
+                <figure class="screenshot">
+                    <img src="../assets/projetos/tela_detalhes_swaply_01.png" alt="Screenshot 1 do projeto" onerror="this.style.display='none'">
+                    <figcaption>Tela de Catálogo de Cursos</figcaption>
+                </figure>
+                <figure class="screenshot">
+                    <img src="../assets/projetos/tela_detalhes_swaply_02.png" alt="Screenshot 2 do projeto" onerror="this.style.display='none'">
+                    <figcaption>Tela de Perfil de Usuário com Créditos e Cursos</figcaption>
+                </figure>
+                <figure class="screenshot">
+                    <img src="../assets/projetos/tela_detalhes_swaply_03.png" alt="Screenshot 3 do projeto" onerror="this.style.display='none'">
+                    <figcaption>Tela de Criação de um Novo Curso</figcaption>
+                </figure>
+            </div>
+        </section>
+
+        <section id="participacao">
+            <h2>Minha participação no projeto</h2>
+            <div class="content-card">
+                <p class="placeholder">Utilizei o Figma para desenhar as primeiras telas da plataforma, que depois foram mudando até chegar em um resultado bom para levar ao desenvolvimento do front-end, onde utilizei React para construir os componentes de cards dos cursos, da agenda de aulas e do calendário, além também de criar as páginas de perfil do usuário, catálogo de cursos e criação de um novo curso</p>
+                <h3 style="margin-top: 1.2rem; margin-bottom: .5rem;">Tecnologias que utilizei</h3>
+                <div class="project-meta">
+                    <span class="tag">React</span>
+                    <span class="tag">Node.js</span>
+                </div>
+            </div>
+        </section>
+
+        <section>
+            <h2>Acessar o código-fonte</h2>
+            <div class="content-card">
+                <p>Consulte o repositório para visualizar os arquivos e o desenvolvimento do projeto.</p>
+                <!-- Troque # pelo endereço do repositório GitHub. -->
+                <div class="actions">
+                    <a class="button" href="https://github.com/Swaply-Conhecimento/swaply-web" target="_blank" rel="noopener noreferrer">Acessar código web no GitHub</a>
+                    <a class="button" href="https://github.com/Swaply-Conhecimento/swaply-api" target="_blank" rel="noopener noreferrer">Acessar código da api no GitHub</a>
+                    <a class="button secondary" href="../index.html">Voltar ao portfólio</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>José Augusto Mamani Rosales</p>
+        <p>Portfólio Pessoal · <span id="year-copy"></span></p>
+    </footer>
+    <script>
+        document.getElementById('year-copy').textContent = new Date().getFullYear();
+    </script>
+</body>
+</html>
